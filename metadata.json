@@ -1,0 +1,6 @@
+{
+  "name": "ЕГЭ по истории 2027 — тренажёр репетитора",
+  "description": "Полноценное PWA-приложение для подготовки к ЕГЭ по истории 2027 года и работы репетитора с учениками по официальным документам ФИПИ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
