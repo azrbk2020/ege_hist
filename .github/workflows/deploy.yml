@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: bun install
       - name: Build
-        run: bunx vite build --base=/<имя-репозитория>/
+        run: bunx vite build --base=/ege_hist/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
